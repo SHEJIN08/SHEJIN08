@@ -6,20 +6,14 @@
   Building scalable applications and exploring modern technologies.
 </p>
 
-<p align="center">
-  <a href="https://github.com/SHEJIN08">
-    <img src="https://komarev.com/ghpvc/?username=SHEJIN08&label=Profile%20Views&color=grey&style=flat" alt="Profile Views" />
-  </a>
-</p>
-
 ---
 
 ### 👨‍💻 About Me
 
 - 💻 Full Stack Developer passionate about building real-world applications.
 - 🚀 Interested in scalable architectures and distributed systems.
-- ☁️ Exploring Cloud Computing, Docker, Kubernetes, and CI/CD.
-- 🤖 Learning AI, Large Language Models, and Retrieval-Augmented Generation (RAG).
+- ☁️ Exploring Cloud Computing, Docker, Kubernetes and CI/CD.
+- 🤖 Learning AI, Large Language Models and Retrieval-Augmented Generation (RAG).
 - 🎯 Focused on continuous learning and solving real-world problems.
 
 ---
@@ -66,7 +60,7 @@
 
 **1. LapStore – E-commerce Application**
 
-A full-stack laptop e-commerce application featuring authentication, product management, wishlist, wallet, and order management.
+A full-stack laptop e-commerce application featuring authentication, product management, wishlist, wallet and order management.
 
 Tech: Node.js, Express.js, MongoDB, EJS
 
@@ -84,15 +78,6 @@ Tech: Node.js, Ollama, ChromaDB, Embeddings, RAG
 
 ---
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SHEJIN08&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHEJIN08&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
-
----
-
 ### 🤝 Connect With Me
 
 <p align="left">
@@ -107,5 +92,5 @@ Tech: Node.js, Ollama, ChromaDB, Embeddings, RAG
 ---
 
 <p align="center">
-  <i>"Learning, building, and improving one project at a time."</i>
+  <i>"Learning, building and improving one project at a time."</i>
 </p>
